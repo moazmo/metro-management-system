@@ -60,8 +60,18 @@ Team project for the Programming Language 2 (Java) course — Project 8.
 
 ## Run it
 
-You need **JDK 25**. Nothing else has to be installed: the build tool is
-downloaded by the wrapper script the first time you use it.
+### Windows x64 portable download
+
+Get `Metro-Windows-x64.zip` from the [GitHub Releases page](https://github.com/moazmo/metro-management-system/releases).
+Extract the whole ZIP and double-click **Run Metro.cmd**. The portable download
+includes Java and JavaFX. It runs offline after extraction and saves its demo
+data in the extracted folder.
+
+### From source
+
+Install **JDK 25**. On Windows, unzip the source download and double-click
+**Run Metro.cmd**. The first run needs internet access for the Maven wrapper
+and dependencies. The terminal keeps any startup error visible.
 
 ```bash
 ./mvnw javafx:run     # start the application
